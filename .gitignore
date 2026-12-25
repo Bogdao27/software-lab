@@ -21,3 +21,23 @@ dist/
 build/
 .venv/
 __pycache__/
+
+# Key stores
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Caches and temporary files
+.cache/
+*.tmp
+
+# Heavy source files and archives
+*.psd
+*.psb
+*.blend
+*.mov
+*.mp4
+*.zip
+*.7z
+*.rar
